@@ -12,6 +12,7 @@ Hi 👋, I'm K47de
 -   :star: [Projects stared by me](https://github.com/kqnade?tab=stars)
 -   :mailbox: Reach me on [Email](mailto:contact@k4na.de)
 
+<!---
 <img width=100% src="https://raw.githubusercontent.com/kqnade/kqnade/refs/heads/main/1.gif">
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kqnade/lastfm-stats/refs/heads/main/output/stats.svg">
@@ -26,3 +27,5 @@ Hi 👋, I'm K47de
     <img width="48%" src="https://raw.githubusercontent.com/kqnade/lastfm-stats/refs/heads/main/output/top-artists.svg">
 </picture>
 <a target="_blank" rel="noopener noreferrer" href="https://last.fm/user/k47de"><img width=100% src="https://raw.githubusercontent.com/kqnade/lastfm-stats/refs/heads/main/output/calendar.svg"></a>
+
+--->
